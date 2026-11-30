@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>API Explorer - Character Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>API EXPLORER</h1>
+        <p>Discover characters from the Rick and Morty universe.</p>
+    </header>
+
+    <main>
+
+        <section class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search characters by name..."
+            >
+
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <p id="message">Loading characters...</p>
+
+        <section class="character-grid" id="characterGrid"></section>
+
+        <button id="loadMoreBtn" hidden>Load More</button>
+
+    </main>
+
+    <footer>
+        <p>© 2026 API Explorer. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
